@@ -19,14 +19,11 @@ const categories = [
   { label: 'Educação', category: 'Educação' },
 ];
 
-const subsOf = (cat?: Category) => {
-  const pages = (cat?.subpages ?? []).map((page) => ({ label: page.name, href: page.href }));
-  const topics = (cat?.subthemes ?? [])
+const subsOf = (cat?: Category) =>
+  (cat?.subthemes ?? [])
     .map((s) => themes.find((x) => x.slug === s))
     .filter((x) => x && posts.filter((p) => matchesTheme(x, p.id, p.data.tags ?? [])).length >= MIN_THEME_POSTS)
     .map((x) => ({ label: x.name, href: themeHref(x.slug) }));
-  return [...pages, ...topics];
-};
 
 const nav = [
   { label: 'Início', href: '/', subs: [] },
@@ -265,7 +262,7 @@ const hasCurrentSub = (subs: { href: string }[]) =>
     font-weight: 600;
     font-size: 0.9rem;
     color: var(--ink);
-    padding: 0 10px;
+    padding: 0 clamp(6px, calc(4vw - 40px), 10px);
     white-space: nowrap;
     transition: color var(--dur-fast) ease;
   }
