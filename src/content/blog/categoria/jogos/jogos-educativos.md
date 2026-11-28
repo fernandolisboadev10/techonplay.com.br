@@ -1,17 +1,17 @@
 ---
-title: "Jogos educativos: como aprender brincando no navegador"
-seoTitle: "Jogos educativos para aprender no navegador"
-description: "Entenda como escolher jogos educativos grátis no navegador e transformar uma rodada em atividade de matemática, ciências, linguagem ou lógica."
+title: "Jogos educativos: como escolher atividades para aprender brincando"
+seoTitle: "Como escolher jogos educativos para aprender"
+description: "Veja como escolher jogos educativos e transformar cada atividade em uma oportunidade de aprender matemática, ciências, linguagem ou lógica."
 category: "Jogos"
 date: 2026-11-28T13:00:00-03:00
 readingTime: "5 min"
 image: "../../images/jogos-educativos-aprender-navegador.webp"
-imageAlt: "Criança aprendendo com jogo educativo no navegador enquanto uma adulta acompanha"
+imageAlt: "Criança aprendendo com um jogo educativo no computador enquanto uma adulta acompanha"
 tags: ["Jogos educativos", "Matemática", "Ciências", "Lógica", "Estudo"]
 related: ["lego-ev3-bncc-computacao", "competencias-bncc-robotica-educacional", "o-que-e-bncc"]
 faq:
-  - question: "Jogos educativos gratuitos funcionam no navegador?"
-    answer: "Muitos jogos educativos funcionam diretamente no navegador, sem instalação. Antes de começar, confira a idade recomendada, a atividade proposta e se o conteúdo combina com o objetivo de estudo."
+  - question: "Como escolher um jogo educativo?"
+    answer: "Escolha uma atividade adequada à idade e ao objetivo de estudo, como praticar cálculo mental, ampliar vocabulário, testar hipóteses ou exercitar a lógica."
   - question: "Como usar jogos educativos em sala de aula?"
     answer: "Defina um objetivo curto, organize a atividade individualmente ou em dupla e termine com uma conversa sobre a estratégia usada para chegar às respostas."
   - question: "Jogo educativo substitui a explicação do conteúdo?"
@@ -57,9 +57,9 @@ Prefira jogos que expliquem a proposta com clareza e tenham objetivos adequados 
 
 ## Perguntas frequentes
 
-### Jogos educativos gratuitos funcionam no navegador?
+### Como escolher um jogo educativo?
 
-Muitos jogos educativos funcionam diretamente no navegador, sem instalação. Antes de começar, confira a idade recomendada, a atividade proposta e se o conteúdo combina com o objetivo de estudo.
+Escolha uma atividade adequada à idade e ao objetivo de estudo, como praticar cálculo mental, ampliar vocabulário, testar hipóteses ou exercitar a lógica.
 
 ### Como usar jogos educativos em sala de aula?
 
