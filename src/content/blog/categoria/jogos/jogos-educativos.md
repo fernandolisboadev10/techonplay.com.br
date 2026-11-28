@@ -1,10 +1,12 @@
 ---
-title: "Jogos educativos grátis para jogar no navegador"
-seoTitle: "Jogos educativos grátis para jogar no navegador"
+title: "Jogos educativos: como aprender brincando no navegador"
+seoTitle: "Jogos educativos para aprender no navegador"
 description: "Entenda como escolher jogos educativos grátis no navegador e transformar uma rodada em atividade de matemática, ciências, linguagem ou lógica."
 category: "Jogos"
 date: 2026-11-28T13:00:00-03:00
 readingTime: "5 min"
+image: "../../images/jogos-educativos-aprender-navegador.webp"
+imageAlt: "Criança aprendendo com jogo educativo no navegador enquanto uma adulta acompanha"
 tags: ["Jogos educativos", "Matemática", "Ciências", "Lógica", "Estudo"]
 related: ["lego-ev3-bncc-computacao", "competencias-bncc-robotica-educacional", "o-que-e-bncc"]
 faq:
