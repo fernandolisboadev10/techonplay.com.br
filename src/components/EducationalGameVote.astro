@@ -1,27 +1,22 @@
 ---
 import { educationalGames } from '../data/educationalGames';
 
-const initialVotes: Partial<Record<string, number>> = { 'neon-rails': 1 };
+const voteApi = import.meta.env.PUBLIC_GAME_VOTE_API_URL;
 ---
 <section id="votacao" class="game-vote" aria-labelledby="vote-title">
   <h2 id="vote-title">Qual foi o melhor jogo?</h2>
-  <p>Vote no seu favorito. Os totais são salvos neste navegador, com um voto por sessão.</p>
-  <form data-game-vote hidden>
-    <fieldset>
+  <p>Vote no seu favorito. O resultado é compartilhado entre os visitantes, com um voto por navegador.</p>
+  <form data-game-vote data-api={voteApi} hidden>
+    <fieldset disabled>
       <legend class="sr-only">Escolha um jogo</legend>
       <div class="choices">
-        {educationalGames.map((game) => {
-          const initial = initialVotes[game.slug] ?? 0;
-          return (
-            <label>
-              <input type="radio" name="game" value={game.slug} required />
-              <span data-game-name>{game.title}</span>
-              <span class="vote-count" data-vote-count={game.slug} data-initial-votes={initial}>
-                {initial} {initial === 1 ? 'voto' : 'votos'}
-              </span>
-            </label>
-          );
-        })}
+        {educationalGames.map((game) => (
+          <label>
+            <input type="radio" name="game" value={game.slug} required />
+            <span data-game-name>{game.title}</span>
+            <span class="vote-count" data-vote-count={game.slug} hidden></span>
+          </label>
+        ))}
       </div>
     </fieldset>
     <button type="submit" disabled>Confirmar voto</button>
@@ -31,6 +26,8 @@ const initialVotes: Partial<Record<string, number>> = { 'neon-rails': 1 };
 </section>
 
 <script>
+  type VoteResult = { vote: string | null; totals: Record<string, number> };
+
   const form = document.querySelector<HTMLFormElement>('[data-game-vote]');
   const status = document.querySelector<HTMLElement>('[data-vote-status]');
 
@@ -39,91 +36,90 @@ const initialVotes: Partial<Record<string, number>> = { 'neon-rails': 1 };
     const fieldset = form.querySelector('fieldset')!;
     const choices = [...form.querySelectorAll<HTMLInputElement>('input[name="game"]')];
     const counters = [...form.querySelectorAll<HTMLElement>('[data-vote-count]')];
-    const cookieName = 'techonplay_arcade_vote';
-    const totalsKey = 'techonplay_arcade_vote_totals';
-    const pagePath = '/categoria/jogos/jogos-educativos/';
-    let pending = false;
+    const api = form.dataset.api;
+    const voterKey = 'techonplay_arcade_voter';
+    let busy = false;
+    let recordedVote: string | null = null;
 
-    function getVote() {
-      const prefix = `${cookieName}=`;
-      const value = document.cookie.split('; ').find((cookie) => cookie.startsWith(prefix))?.slice(prefix.length);
-      return choices.find((choice) => choice.value === value);
-    }
-
-    function getTotals(): Record<string, number> {
-      try {
-        const totals = JSON.parse(localStorage.getItem(totalsKey) ?? '{}');
-        return totals && typeof totals === 'object' && !Array.isArray(totals) ? totals : {};
-      } catch {
-        return {};
-      }
-    }
-
-    function localCount(totals: Record<string, number>, slug: string) {
-      const count = totals[slug];
-      return Number.isSafeInteger(count) && count >= 0 ? count : 0;
-    }
-
-    function renderTotals() {
-      const totals = getTotals();
-      counters.forEach((counter) => {
-        const count = Number(counter.dataset.initialVotes) + localCount(totals, counter.dataset.voteCount!);
-        counter.textContent = `${count.toLocaleString('pt-BR')} ${count === 1 ? 'voto' : 'votos'}`;
-      });
-    }
-
-    function refresh() {
-      renderTotals();
-      const vote = getVote();
+    function refreshForm() {
+      const vote = choices.find((choice) => choice.value === recordedVote);
       if (vote) {
         vote.checked = true;
-        const game = vote.labels?.[0]?.querySelector('[data-game-name]')?.textContent;
-        status!.textContent = `Você votou em ${game} nesta sessão.`;
       }
-      fieldset.disabled = Boolean(vote);
-      button.disabled = pending || Boolean(vote) || !choices.some((choice) => choice.checked);
-      button.hidden = Boolean(vote);
+      fieldset.disabled = busy || Boolean(recordedVote);
+      button.disabled = fieldset.disabled || !choices.some((choice) => choice.checked);
+      button.hidden = Boolean(recordedVote);
     }
 
-    function voteFor(choice: HTMLInputElement) {
-      if (getVote()) return;
-      const secure = location.protocol === 'https:' ? '; Secure' : '';
-      const cookieOptions = `Path=${pagePath}; SameSite=Lax${secure}`;
-      document.cookie = `${cookieName}=${choice.value}; ${cookieOptions}`;
-      if (!getVote()) {
-        status!.textContent = 'Permita os cookies do site para votar nesta sessão.';
-        return;
-      }
+    function getOrCreateVoter() {
+      const existing = localStorage.getItem(voterKey);
+      if (existing) return existing;
+      const voter = crypto.randomUUID();
+      localStorage.setItem(voterKey, voter);
+      return voter;
+    }
+
+    async function syncVote(game?: string) {
+      if (!api || busy) return;
+      busy = true;
+      refreshForm();
       try {
-        const totals = getTotals();
-        totals[choice.value] = localCount(totals, choice.value) + 1;
-        localStorage.setItem(totalsKey, JSON.stringify(totals));
+        const url = new URL(api, location.href);
+        const options: RequestInit = { signal: AbortSignal.timeout(10000) };
+        let voter: string | null;
+        try {
+          voter = game
+            ? await (navigator.locks ? navigator.locks.request(voterKey, getOrCreateVoter) : getOrCreateVoter())
+            : localStorage.getItem(voterKey);
+        } catch {
+          status!.textContent = 'Permita o armazenamento no navegador para usar a votação.';
+          return;
+        }
+        if (game) {
+          options.method = 'POST';
+          options.headers = { 'Content-Type': 'application/json' };
+          options.body = JSON.stringify({ voter, game });
+        } else if (voter) {
+          url.searchParams.set('voter', voter);
+        }
+        const response = await fetch(url, options);
+        if (!response.ok) throw new Error('Falha na votação.');
+        const result: VoteResult = await response.json();
+        if (!result.totals || (game && !result.vote)) throw new Error('Resposta inválida.');
+
+        recordedVote = result.vote;
+        for (const counter of counters) {
+          const count = result.totals[counter.dataset.voteCount!] ?? 0;
+          counter.textContent = `${count.toLocaleString('pt-BR')} ${count === 1 ? 'voto' : 'votos'}`;
+          counter.hidden = false;
+        }
+        const vote = choices.find((choice) => choice.value === recordedVote);
+        const title = vote?.labels?.[0]?.querySelector('[data-game-name]')?.textContent;
+        status!.textContent = title ? `Seu voto em ${title} está registrado.` : '';
       } catch {
-        document.cookie = `${cookieName}=; ${cookieOptions}; Max-Age=0`;
-        status!.textContent = 'O navegador bloqueou o armazenamento do voto. Tente novamente após habilitá-lo.';
+        status!.textContent = game
+          ? 'Não foi possível confirmar o voto. Tente novamente.'
+          : 'Não foi possível carregar o resultado agora.';
+      } finally {
+        busy = false;
+        refreshForm();
       }
     }
 
-    form.addEventListener('change', refresh);
-    form.addEventListener('submit', async (event) => {
+    form.addEventListener('change', refreshForm);
+    form.addEventListener('submit', (event) => {
       event.preventDefault();
       const choice = choices.find((option) => option.checked);
-      if (pending || !choice) return;
-      pending = true;
-      refresh();
-      try {
-        if (navigator.locks) await navigator.locks.request(cookieName, () => voteFor(choice));
-        else voteFor(choice);
-      } finally {
-        pending = false;
-        refresh();
-      }
+      if (choice && !recordedVote) void syncVote(choice.value);
     });
-    window.addEventListener('pageshow', refresh);
-    window.addEventListener('storage', (event) => { if (event.key === totalsKey || event.key === null) refresh(); });
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
-    form.hidden = false;
-    refresh();
+    if (api) {
+      form.hidden = false;
+      void syncVote();
+      window.addEventListener('pageshow', (event) => { if (event.persisted) void syncVote(); });
+      window.addEventListener('storage', (event) => { if (event.key === voterKey) void syncVote(); });
+    } else {
+      status.textContent = 'A votação está indisponível no momento.';
+    }
   }
 </script>
 

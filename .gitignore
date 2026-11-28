@@ -2,6 +2,7 @@
 dist/
 # generated types
 .astro/
+game-vote/.wrangler/
 
 # dependencies
 node_modules/

@@ -24,6 +24,8 @@ jobs:
       - name: Datar atualizações dos artigos pelo Git
         run: node scripts/derive-updated.mjs
       - uses: withastro/action@v3
+        env:
+          PUBLIC_GAME_VOTE_API_URL: ${{ vars.PUBLIC_GAME_VOTE_API_URL }}
         with:
           node-version: '22'
   deploy:
