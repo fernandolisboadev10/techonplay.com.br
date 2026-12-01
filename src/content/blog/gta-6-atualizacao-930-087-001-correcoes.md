@@ -3,7 +3,7 @@ title: "GTA 6 recebe atualização: veja o que o patch corrigiu"
 seoTitle: "GTA 6: o que muda na atualização 930.087.001"
 description: "A atualização 930.087.001 de GTA 6 corrige missões travadas, clima, travamentos e falhas no Xbox. Veja os destaques e como instalar no PS5 e Xbox."
 category: "Jogos"
-date: 2026-12-01T18:30:00-03:00
+date: 2026-12-01T17:00:00-03:00
 readingTime: "6 min"
 image: "./images/gta-6-atualizacao-930-087-001-correcoes.webp"
 imageAlt: "Controle de videogame diante de uma TV com uma cidade costeira de mundo aberto, enquanto uma atualização é instalada"
