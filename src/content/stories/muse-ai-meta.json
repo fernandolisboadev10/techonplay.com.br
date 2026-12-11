@@ -1,0 +1,77 @@
+{
+  "title": "9 formas de usar o Muse, a IA da Meta",
+  "description": "Veja como usar o Muse para monitorar ofertas, organizar compras, conferir a agenda e planejar sua próxima viagem.",
+  "date": "2026-12-10T16:00:00-03:00",
+  "post": "muse-ai-meta-como-usar",
+  "poster": "/web-stories/muse-ai-meta/poster-portrait.jpg",
+  "cover": "/web-stories/muse-ai-meta/capa.jpg",
+  "coverKicker": "Muse no dia a dia",
+  "coverNumber": "9",
+  "coverTitle": "formas de usar a IA da Meta",
+  "coverAlt": "Jolly, mascote do Muse, de fones diante de um notebook preto em um escritório",
+  "cta": "Copie os 9 comandos no artigo",
+  "pages": [
+    {
+      "kicker": "1 de 9 · Ofertas",
+      "title": "Receba um alerta de preço",
+      "text": "Diga qual produto você quer e quanto aceita pagar. Peça um aviso quando aparecer uma oferta.",
+      "bg": "/web-stories/muse-ai-meta/01-alerta-de-preco.jpg",
+      "alt": "Jolly compara etiquetas ao lado de um leitor digital e de um sino de notificação"
+    },
+    {
+      "kicker": "2 de 9 · Supermercado",
+      "title": "Monte a lista de compras",
+      "text": "Diga o que vai cozinhar e o que já tem na despensa. Peça uma lista só com o que falta.",
+      "bg": "/web-stories/muse-ai-meta/02-lista-do-mercado.jpg",
+      "alt": "Jolly confere a lista de compras perto de uma sacola com verduras"
+    },
+    {
+      "kicker": "3 de 9 · Entregas",
+      "title": "Acompanhe seu pedido",
+      "text": "Com uma loja compatível conectada, peça o status do pedido e a previsão de entrega.",
+      "bg": "/web-stories/muse-ai-meta/03-entrega.jpg",
+      "alt": "Jolly segura um pacote de papelão junto à porta de casa"
+    },
+    {
+      "kicker": "4 de 9 · Cinema",
+      "title": "Ache uma sessão no seu horário",
+      "text": "Informe o filme, o bairro e o horário. Confira o preço final e os assentos antes de comprar.",
+      "bg": "/web-stories/muse-ai-meta/04-cinema.jpg",
+      "alt": "Jolly aparece em um cinema com pipoca e ingressos"
+    },
+    {
+      "kicker": "5 de 9 · Viagem",
+      "title": "Compare voo e hotel",
+      "text": "Passe as datas e o orçamento. Peça três opções com taxas e regras de cancelamento.",
+      "bg": "/web-stories/muse-ai-meta/05-viagem.jpg",
+      "alt": "Jolly planeja uma viagem com mapa, avião em miniatura e mala"
+    },
+    {
+      "kicker": "6 de 9 · Agenda",
+      "title": "Encontre conflitos de horário",
+      "text": "Com o Google Agenda conectado, peça ao Muse que aponte sobreposições e intervalos apertados.",
+      "bg": "/web-stories/muse-ai-meta/06-agenda.jpg",
+      "alt": "Jolly confere um calendário de mesa ao lado de um relógio"
+    },
+    {
+      "kicker": "7 de 9 · E-mail",
+      "title": "Ache mensagens sem resposta",
+      "text": "Com o Gmail conectado, peça uma lista de pendências e rascunhos para revisar antes de enviar.",
+      "bg": "/web-stories/muse-ai-meta/07-email.jpg",
+      "alt": "Jolly organiza envelopes em uma mesa com notebook"
+    },
+    {
+      "kicker": "8 de 9 · Estudos",
+      "title": "Busque cursos para a sua rotina",
+      "text": "Informe o tema e o horário livre. Peça opções online com duração, preço e requisitos.",
+      "bg": "/web-stories/muse-ai-meta/08-cursos.jpg",
+      "alt": "Jolly consulta uma aula no notebook ao lado de livros de estudo"
+    }
+  ],
+  "closing": {
+    "kicker": "9 de 9 · Projetos",
+    "title": "Crie um painel para sua mudança",
+    "text": "No recurso Espaços, peça um quadro com tarefas por cômodo, prazos e uma lista do que já foi resolvido.",
+    "bg": "/web-stories/muse-ai-meta/09-projetos.jpg"
+  }
+}
