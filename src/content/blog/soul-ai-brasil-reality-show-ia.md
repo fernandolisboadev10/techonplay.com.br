@@ -5,8 +5,8 @@ description: "Conheça o SOUL AI Brasil, reality de 27 dias com influenciadores 
 category: "Inteligência Artificial"
 date: 2026-12-13T17:20:00-03:00
 readingTime: "4 min"
-image: "./images/soul-ai-brasil-formato.webp"
-imageAlt: "Arte oficial do SOUL AI Brasil com os números do reality e os quatro personagens da equipe de apresentação"
+image: "./images/soul-ai-brasil-capa.webp"
+imageAlt: "Arte oficial do SOUL AI Brasil com os retratos de PROMPT, AGENTE, TOKEN e Dra. Sinapse"
 tags: ["Inteligência Artificial", "Reality Show", "Influenciadores Virtuais"]
 related: ["riscos-de-videos-criados-com-ia-influenciadora-falsa", "higgsfield-startup-de-video-com-ia"]
 ---
@@ -19,7 +19,7 @@ Personagens virtuais já circulam nas redes sociais. O TechOnPlay mostrou [como 
 
 A produção prevê 27 vagas, uma para cada unidade federativa. Ao longo da temporada, os personagens vão passar por desafios e experiências ligados a diferentes regiões do país. A organização planeja mostrar o percurso em fotos e vídeos no Instagram, com publicações sobre rotas, culturas e experiências locais.
 
-![Página inicial do SOUL AI Brasil com a proposta de reunir 27 influenciadores virtuais em 27 dias e os retratos da equipe de apresentação](./images/soul-ai-brasil-formato.webp)
+<img src="/images/soul-ai-brasil/formato.webp" alt="Página inicial do SOUL AI Brasil com a proposta de reunir 27 influenciadores virtuais em 27 dias e os retratos da equipe de apresentação" width="1517" height="712" decoding="async">
 
 *Divulgação do formato do reality. Imagem: reprodução do site do SOUL AI Brasil.*
 
@@ -29,7 +29,7 @@ Cada influenciador terá um criador independente nos bastidores. Essa pessoa res
 
 Três personagens de IA apresentam a competição. A Dra. Sinapse completa a equipe e atua como terapeuta dos participantes na dinâmica do programa.
 
-![PROMPT, AGENTE, TOKEN e Dra. Sinapse, quatro personagens virtuais do SOUL AI Brasil](./images/soul-ai-brasil-apresentadores.webp)
+<img src="/images/soul-ai-brasil/apresentadores.webp" alt="PROMPT, AGENTE, TOKEN e Dra. Sinapse, quatro personagens virtuais do SOUL AI Brasil" width="1347" height="712" decoding="async">
 
 *Equipe virtual do reality. Imagem: reprodução do site do SOUL AI Brasil.*
 
