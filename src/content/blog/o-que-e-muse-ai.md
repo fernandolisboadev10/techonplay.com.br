@@ -4,9 +4,10 @@ seoTitle: "O que é Muse AI? Conheça o agente pessoal da Meta"
 description: "Entenda o que é Muse AI, como o agente da Meta executa tarefas, quais permissões ele pede e onde usar a versão em português no Brasil."
 category: "Inteligência Artificial"
 date: 2026-12-17T09:47:00-03:00
+updated: 2026-12-17T10:01:04-03:00
 readingTime: "4 min"
-image: "./images/muse-ai-meta-como-usar.webp"
-imageAlt: "Jolly, mascote do Muse da Meta, usa fones diante de um notebook sobre uma mesa de madeira"
+image: "./images/o-que-e-muse-ai.webp"
+imageAlt: "Ilustração do mascote do Muse ao lado de um notebook, com etiquetas e um sino de notificação"
 tags: ["Muse", "Meta", "Agentes de IA"]
 related: ["muse-ai-meta-como-usar", "agentes-de-ia-tarefas-do-dia-a-dia"]
 ---
