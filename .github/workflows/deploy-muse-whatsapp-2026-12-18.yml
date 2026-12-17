@@ -1,0 +1,32 @@
+name: Agendar publicação do guia Muse AI no WhatsApp
+
+on:
+  schedule:
+    # Start before the hour to allow for GitHub Actions queueing.
+    - cron: '53 9 18 12 *'
+
+permissions:
+  actions: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Acionar o deploy às 7h de Brasília
+        shell: bash
+        run: |
+          if [[ "$(date -u +%F)" != '2026-12-18' ]]; then
+            exit 0
+          fi
+
+          publish_at=$(date -u --date='2026-12-18 10:00:00 UTC' +%s)
+          seconds_until_publish=$((publish_at - $(date -u +%s)))
+          if (( seconds_until_publish > 0 )); then
+            sleep "$seconds_until_publish"
+          fi
+
+          gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
+          gh workflow disable deploy-muse-whatsapp-2026-12-18.yml --repo "$GITHUB_REPOSITORY"
