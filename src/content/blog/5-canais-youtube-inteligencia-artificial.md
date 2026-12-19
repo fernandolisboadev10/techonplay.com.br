@@ -5,7 +5,7 @@ description: "Veja cinco canais do YouTube para aprender inteligência artificia
 category: "IA"
 date: 2026-12-19T20:35:00-03:00
 readingTime: "6 min"
-image: "./images/5-canais-youtube-inteligencia-artificial.webp"
+image: "./images/canais-youtube-inteligencia-artificial-capa-v2.png"
 imageAlt: "Pessoa estudando inteligência artificial em um notebook com aulas, código e diagramas na tela"
 tags: ["Inteligência artificial", "YouTube", "Programação", "Automação", "Educação"]
 related: ["agentes-de-ia-tarefas-do-dia-a-dia", "como-usar-notebooklm", "ia-que-cria-ia"]
