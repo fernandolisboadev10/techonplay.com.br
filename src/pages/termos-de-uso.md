@@ -44,4 +44,4 @@ O TechOnPlay se reserva o direito de revisar estes Termos a qualquer momento, qu
 
 ## 7. Fale Conosco
 Se você tiver alguma dúvida sobre estes Termos de Uso, entre em contato conosco:  
-E-mail: [techonplay@gmail.com](mailto:techonplay@gmail.com)
+E-mail: [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)

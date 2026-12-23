@@ -71,4 +71,4 @@ O TechOnPlay não coleta intencionalmente nenhuma informação pessoal identific
 
 ## 10. Informações de Contato
 Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco por e-mail:  
-E-mail: [techonplay@gmail.com](mailto:techonplay@gmail.com)
+E-mail: [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)

@@ -3,7 +3,7 @@ title: "IA nas escolas e BNCC Computação: professor, qual sua opinião?"
 description: "A BNCC Computação já vale em 2026 e o MEC publicou orientações sobre IA nas escolas. Professor, conte como isso chega à sua sala de aula."
 category: "Educação"
 date: 2026-10-07T10:15:00-03:00
-updated: 2026-10-07T10:15:00-03:00
+updated: 2026-12-23T18:32:00-03:00
 readingTime: "5 min"
 image: "./images/ia-nas-escolas-professores.webp"
 imageAlt: "Professora usando um assistente de IA no notebook em sala de aula"
@@ -58,7 +58,7 @@ Estas são as perguntas que quero saber a opinião de quem dá aula:
 
 Para responder, escolha o caminho mais fácil:
 
--   📩 Mande um e-mail para [fernandolisboa.dev@gmail.com](mailto:fernandolisboa.dev@gmail.com) com o assunto "IA nas escolas"
+-   📩 Mande um e-mail para [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com) com o assunto "IA nas escolas"
 -   💬 Envie uma mensagem no [Instagram @fernandolisboa.dev](https://www.instagram.com/fernandolisboa.dev/)
 
 Se você não quiser ser identificado, avise na mensagem. As respostas mais relevantes podem virar um novo post, sempre sem divulgar nome ou escola sem a sua autorização.
@@ -85,6 +85,6 @@ _Sim. O documento do MEC cita o apoio ao planejamento, à criação de materiais
 
 ### Como enviar minha opinião como professor?
 
-_Por e-mail, para fernandolisboa.dev@gmail.com, ou por mensagem no Instagram @fernandolisboa.dev. Você pode pedir para não ser identificado._
+_Por e-mail, para contato.techonplay@gmail.com, ou por mensagem no Instagram @fernandolisboa.dev. Você pode pedir para não ser identificado._
 
 Fontes: [Inteligência Artificial na Educação Básica](https://www.gov.br/mec/pt-br/escolas-conectadas/documentos/ia-educacao-basica.pdf) | [cobertura do jornal O Povo](https://www.opovo.com.br/noticias/brasil/2026/04/09/mec-apresenta-documento-para-uso-da-ia-nas-escolas-saiba.html)

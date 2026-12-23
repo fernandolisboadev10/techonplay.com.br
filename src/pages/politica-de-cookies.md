@@ -43,4 +43,4 @@ Podemos atualizar nossa Política de Cookies periodicamente. Recomendamos que vo
 
 ## 6. Fale Conosco
 Se você tiver alguma dúvida sobre o uso de cookies, entre em contato conosco:  
-E-mail: [techonplay@gmail.com](mailto:techonplay@gmail.com)
+E-mail: [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)
