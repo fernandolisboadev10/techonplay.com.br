@@ -3,6 +3,7 @@ title: "WhatsApp libera ligação para quem não tem conta: como funciona"
 description: "O WhatsApp passou a aceitar convidados sem conta em chamadas por link, direto no navegador. Veja como ligar, quem pode entrar e os cuidados contra golpes."
 category: "Apps"
 date: 2026-10-14T16:55:00-03:00
+updated: 2026-12-23T18:42:00-03:00
 readingTime: "4 min"
 image: "./images/whatsapp-ligacao-sem-conta.webp"
 imageAlt: "Pessoa em uma videochamada no navegador do notebook, com um celular com WhatsApp ao lado"
@@ -76,5 +77,7 @@ O WhatsApp afirmou que pretende integrar as chamadas ao Google Agenda e ao Outlo
 **Quem paga?** Ninguém: as chamadas são gratuitas.
 
 **Funciona em chamada individual e em grupo?** Sim, segundo o Canaltech.
+
+Outra novidade em teste são os [lembretes do WhatsApp por e-mail](/whatsapp-lembretes-email/), que avisam sobre atividade ainda não entregue ao celular. O recurso tem disponibilidade própria e não depende das chamadas para convidados.
 
 Fontes: [Canaltech](https://canaltech.com.br/apps/whatsapp-libera-ligacoes-para-qualquer-pessoa-ate-quem-nao-tem-conta/) | [MacRumors](https://www.macrumors.com/2026/10/14/whatsapp-guest-calls/)

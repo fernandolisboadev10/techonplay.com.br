@@ -3,6 +3,7 @@ title: "Como criar figurinha com som no WhatsApp"
 description: "Veja como criar figurinha com som no WhatsApp no Android e no iPhone, usar o áudio de um vídeo ou gravar sua voz e o que fazer se a opção não aparecer."
 category: "Dicas"
 date: 2026-11-25T15:32:00-03:00
+updated: 2026-12-23T18:42:00-03:00
 readingTime: "4 min"
 image: "./images/como-criar-figurinha-com-som-no-whatsapp.webp"
 imageAlt: "Ilustração de celular com uma figurinha de gato e um ícone de áudio ao lado"
@@ -53,6 +54,8 @@ Procure o WhatsApp na **Google Play Store** (Android) ou na **App Store** (iPhon
 Se o botão ainda estiver ausente, a função pode não ter chegado à sua conta. O WABetaInfo observou a criação em parte das contas beta do Android e do iPhone e também em algumas instalações da App Store. Ainda não há uma data anunciada para a liberação geral. Se alguém oferecer um link para desbloquear a função, confira [como identificar um site falso](/como-identificar-site-falso-promocao-amazon-golpe/).
 
 Enquanto espera, você pode **enviar o clipe como vídeo** para manter imagem e som na mesma mensagem. Abra a conversa, toque no **clipe** no Android ou no **+** no iPhone e selecione a mídia da galeria. Na prévia, mantenha o áudio ligado e envie no modo de vídeo. O GIF reproduz o movimento em silêncio. Se você prefere a aparência de figurinha, outra saída é mandar uma figurinha comum e, logo em seguida, uma mensagem de voz.
+
+Se você está acompanhando outras funções em liberação gradual, veja também como funcionam os [avisos do WhatsApp por e-mail para mensagens e chamadas perdidas](/whatsapp-lembretes-email/). O teste é separado do editor de figurinhas.
 
 ## Fontes consultadas
 
