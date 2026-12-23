@@ -18,4 +18,4 @@ Alcance profissionais de tecnologia, tomadores de decisão e entusiastas engajad
 - **Display** — banners nos formatos padrão IAB (Leaderboard, MPU) em áreas de alto tráfego
 - **Newsletter** — sua marca em destaque no resumo semanal enviado aos assinantes
 
-Quer o Media Kit ou discutir pacotes e valores? Envie um e-mail: [techonplay@gmail.com](mailto:techonplay@gmail.com)
+Quer o Media Kit ou discutir pacotes e valores? Envie um e-mail: [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)

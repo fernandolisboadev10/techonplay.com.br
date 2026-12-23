@@ -10,7 +10,7 @@ description: "Fale com o TechOnPlay: pautas, feedback, publicidade e propostas c
 
 Para qualquer assunto, incluindo publicidade, releases de imprensa e suporte geral, envie um e-mail diretamente:
 
-E-mail: [fernandolisboa.dev@gmail.com](mailto:fernandolisboa.dev@gmail.com)
+E-mail: [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)
 
 Nosso objetivo é responder a todas as solicitações comerciais e editoriais em até 48 horas.
 
