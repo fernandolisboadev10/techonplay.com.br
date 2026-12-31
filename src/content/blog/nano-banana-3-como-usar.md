@@ -4,8 +4,9 @@ seoTitle: "Nano Banana 3: como usar e editar fotos no Gemini"
 description: "Aprenda a usar o Nano Banana 3 no Gemini para criar imagens e editar fotos. Veja o passo a passo, prompts para copiar e como funciona o acesso grátis."
 category: "Inteligência Artificial"
 date: 2026-12-30T16:34:00-03:00
+updated: 2026-12-31T10:55:00-03:00
 draft: false
-readingTime: "6 min"
+readingTime: "8 min"
 image: "./images/nano-banana-3-como-usar.webp"
 imageAlt: "Ilustração de IA de uma pessoa usando notebook e mesa digitalizadora para editar a foto de uma planta"
 tags: ["Google", "Gemini", "Nano Banana", "Prompts e comandos"]
@@ -23,7 +24,7 @@ O **Nano Banana 3** é o modelo de criação e edição de imagens do Google anu
 
 Para começar, pense em uma tarefa pequena, como preparar a foto de um produto para um anúncio. Isso facilita comparar o arquivo original com o resultado antes de tentar uma montagem mais complexa. O Nano Banana faz parte do conjunto de [ferramentas de IA do Google](/melhores-ferramentas-de-ia-do-google-2026/), mas aqui vamos usar o caminho pelo Gemini.
 
-Este guia foi preparado com base na documentação oficial consultada em **30 de dezembro de 2026**. Os prompts abaixo são sugestões do TechOnPlay para experimentar, sem promessa de um resultado idêntico em todas as tentativas.
+Este guia foi revisado em **31 de dezembro de 2026**, com base na documentação oficial. Você vai acompanhar um exercício com três imagens: referência, mudança de cor e recorte. **As imagens didáticas e a capa foram criadas com outra ferramenta de IA para ilustrar o processo; não são capturas do Gemini nem um teste de desempenho do Nano Banana 3.** Os prompts são sugestões para experimentar.
 
 ## O que muda no Nano Banana 3?
 
@@ -39,7 +40,7 @@ O anúncio do Gemini informa acesso para usuários com **18 anos ou mais**, com 
 
 O nome Nano Banana 3 identifica o modelo, não um aplicativo separado que você precisa instalar. Para acompanhar este tutorial, use o Gemini oficial. Não é necessário procurar um site com “Nano Banana” no endereço.
 
-Separe uma foto nítida, sem dados pessoais desnecessários, e guarde o original. Para aprender, uma imagem simples de um objeto sobre uma mesa facilita perceber alterações indesejadas. Se o objetivo for divulgar um produto, observe detalhes que não podem mudar: cor, acabamento, quantidade de peças e proporções.
+Separe uma foto nítida e guarde o original. Para divulgar um produto, observe detalhes que não podem mudar: cor, acabamento, quantidade de peças e proporções.
 
 ## Como usar o Nano Banana 3 no Gemini: passo a passo
 
@@ -53,8 +54,17 @@ Acesse gemini.google.com no navegador e faça login com sua conta Google. No cel
 
 Você pode começar com um texto ou enviar uma imagem de referência. Para este exercício, escolha entre criar uma cena nova e editar uma foto própria. Use um comando com assunto, cenário, iluminação e enquadramento.
 
+<figure style="margin: 1.5rem 0;">
+  <img src="/images/nano-banana-3/reference.webp" alt="Imagem didática de uma jiboia em vaso de terracota sobre mesa de madeira, usada como referência para a edição" width="1200" height="800" loading="lazy" decoding="async" />
+  <figcaption><small>1. Referência do exercício: observe a borda do vaso, as folhas e o desenho da madeira antes de editar. Ilustração criada com IA.</small></figcaption>
+</figure>
+
+<a href="/images/nano-banana-3/reference.webp" download="nano-banana-exercicio-referencia.webp">Baixar a imagem de referência para acompanhar o exercício</a>.
+
+Salve uma cópia e envie-a ao Gemini para começar pela edição de cor. Se preferir criar sua própria cena, use este prompt:
+
 ```prompt
-Crie uma fotografia de uma pequena planta em vaso de cerâmica sobre uma mesa de madeira clara. Use luz suave de janela, fundo neutro e enquadramento horizontal 3:2. Mostre o vaso inteiro. Não inclua palavras nem logotipos.
+Crie uma fotografia de uma pequena jiboia em vaso cilíndrico de terracota sobre uma mesa de madeira clara. Use luz suave de janela pela esquerda, parede neutra e enquadramento horizontal 3:2. Mostre a planta e o vaso inteiros. Não inclua palavras nem logotipos.
 ```
 
 ### 3. Peça uma alteração específica
@@ -65,9 +75,16 @@ Abra o resultado ou envie a foto que deseja editar. Descreva a mudança; se o ed
 Na imagem enviada, altere apenas a cor do vaso para azul-escuro. Preserve o formato e a textura da cerâmica, a planta, a mesa e o enquadramento. Mantenha a direção da luz e as sombras coerentes com a foto original.
 ```
 
+<figure style="margin: 1.5rem 0;">
+  <img src="/images/nano-banana-3/pot-color-edit.webp" alt="Exemplo didático da mesma planta com o vaso azul-escuro, para comparar folhas, borda do vaso e cenário com a referência" width="1200" height="800" loading="lazy" decoding="async" />
+  <figcaption><small>2. Objetivo da edição: mudar a cor do vaso e conferir se o restante continua reconhecível. Exemplo ilustrativo criado com IA, não um resultado do Nano Banana 3.</small></figcaption>
+</figure>
+
 ### 4. Compare antes de continuar
 
 Olhe além da parte que você pediu para mudar. As folhas continuam com o mesmo formato? A borda do vaso está inteira? O fundo ganhou algum objeto? Se houver um erro, volte ao original ou peça uma correção pontual.
+
+Abra as duas versões lado a lado e amplie para 100%. Compare **a ponta das folhas, a boca do vaso e os veios da madeira**. Se o vaso mudou de tamanho ou ganhou um acabamento diferente, a edição também alterou o produto. A imagem azul mostra o objetivo do exercício, não um padrão garantido de precisão.
 
 ```prompt
 O vaso ficou mais largo nesta versão. Recupere o formato e as proporções do vaso da foto original, mantendo somente a mudança para azul-escuro. Não acrescente objetos à cena.
@@ -101,7 +118,26 @@ Crie uma fotografia editorial horizontal 3:2 de uma mesa de estudos com caderno 
 Extraia apenas o vaso com a planta da imagem enviada e coloque-o sobre fundo transparente. Preserve as folhas finas, as bordas e a textura do vaso. Não inclua a mesa, sombra externa, contorno branco ou fundo quadriculado desenhado.
 ```
 
+<figure style="margin: 1.5rem 0;">
+  <img src="/images/nano-banana-3/plant-cutout.webp" alt="Recorte didático da planta com vaso azul e fundo transparente, mostrando as bordas das folhas e o espaço entre os caules" width="1200" height="800" loading="lazy" decoding="async" />
+  <figcaption><small>3. Recorte com transparência real: o fundo da página aparece ao redor da planta. Observe folhas finas e espaços entre os caules. Ilustração criada com IA.</small></figcaption>
+</figure>
+
 Transparência é um dos recursos anunciados para a versão. Depois de baixar, teste o arquivo sobre fundos claro e escuro: isso ajuda a identificar halos ou partes do objeto que desapareceram.
+
+**Um quadriculado visível não comprova transparência.** Coloque o arquivo sobre uma cor forte em um editor: se o quadriculado continuar aparecendo, ele foi desenhado na imagem. Ao salvar seu resultado, prefira o download original em PNG quando houver transparência; JPEG não preserva esse fundo transparente.
+
+## A edição saiu errada? Veja o que ajustar
+
+| Problema que você vê | Próxima tentativa |
+|---|---|
+| Folhas, rosto ou produto mudaram | Reenvie o original, reduza o pedido a uma mudança e descreva o que deve permanecer. |
+| O fundo ficou bom, mas a sombra parece flutuar | Peça uma sombra de contato na base, coerente com a direção da luz. |
+| Texto com letras trocadas | Confira palavra por palavra ou acrescente o texto depois em um editor. |
+| O recorte ganhou borda branca | Peça remoção do halo e confira o arquivo sobre fundo escuro. |
+| A opção de imagem não aparece | Confira conta, idade, atualização do app e disponibilidade do recurso na sua região. |
+
+Se a tentativa continuar mudando detalhes importantes, preserve o original e faça um ajuste manual. Para vender um produto, uma edição que inventa textura, acabamento ou acessórios pode mostrar algo diferente do que o comprador receberá.
 
 ## Gemini ou Google Flow: por onde começar?
 
